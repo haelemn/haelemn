@@ -1,7 +1,7 @@
 ### Hi there, I'm Muhammad Hilal Hilmi (HaeL)! 👋
 
 **Tech Enthusiast | Web Developer & Digital Solutions Builder**  
-📍 Greater Jakarta, Indonesia
+📍Jakarta, Indonesia
 
 A tech enthusiast passionate about building practical digital solutions—bridging business process analysis and ERP system implementation with custom web applications, SQL databases, API integrations, and secure VPS/SSL deployments.
 
